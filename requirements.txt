@@ -1,0 +1,20 @@
+# -*- coding: utf-8 -*-
+# Tello Follow 精简版，Windows x64 / Python 3.10
+# 在联网时执行 python -m pip install -r requirements.txt
+
+# YOLOv5 推理和非极大值抑制，升级时需核对这两个包的版本组合
+torch==2.10.0
+torchvision==0.25.0
+
+# 数组运算、卡尔曼滤波和匈牙利匹配
+numpy==2.2.6
+scipy==1.15.3
+
+# 摄像头、视频读写、交互窗口和中文标注
+# 需要带窗口功能的 OpenCV，请勿同时安装 opencv-python-headless
+opencv-python==4.12.0.88
+Pillow==11.3.0
+
+# Tello 无人机通信和实时图传解码（--tello 模式）
+tellopy==0.7.0
+av==17.1.0
